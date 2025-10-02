@@ -16,7 +16,6 @@ const Footer = () => {
   return (
     <footer className="footer">
       <div className="footer-content">
-        {/* Company Info */}
         <div className="footer-section">
           <h3>TeknikInformatikaID</h3>
           <p>Jasa pembuatan website, aplikasi, dan Android profesional dengan kualitas terbaik dan harga terjangkau.</p>
@@ -26,6 +25,7 @@ const Footer = () => {
               className="social-icon"
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="WhatsApp"
             >
               <MessageCircle size={22} />
             </a>
@@ -34,13 +34,13 @@ const Footer = () => {
               className="social-icon"
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="Instagram"
             >
               <Instagram size={22} />
             </a>
           </div>
         </div>
 
-        {/* Quick Links */}
         <div className="footer-section">
           <h3>Quick Links</h3>
           <Link to="/">Home</Link>
@@ -52,7 +52,6 @@ const Footer = () => {
           <Link to="/about">About</Link>
         </div>
 
-        {/* Technologies */}
         <div className="footer-section">
           <h3>Technologies</h3>
           <div className="tech-icons">
@@ -67,7 +66,6 @@ const Footer = () => {
           </div>
         </div>
 
-        {/* Newsletter */}
         <div className="footer-section">
           <h3>Newsletter</h3>
           <p>Dapatkan update terbaru dan penawaran spesial langsung ke email Anda.</p>
@@ -83,17 +81,16 @@ const Footer = () => {
           </form>
         </div>
 
-        {/* Address & Map */}
         <div className="footer-section">
           <h3>Alamat Kami</h3>
           <p><MapPin size={18} style={{display: 'inline', marginRight: '8px'}} />Jalan Tarutung No. 49, Pematangsiantar, Sumatera Utara</p>
           <div className="footer-map">
             <iframe 
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3986.2686845962373!2d99.05891731475394!3d2.9642668977163947!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30315b85e7bb13e9%3A0x7b5e4c8d8e6f4c5a!2sJl.%20Tarutung%2C%20Pematangsiantar%2C%20Sumatera%20Utara!5e0!3m2!1sid!2sid!4v1234567890"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3986.3928794651467!2d99.06040731475404!3d2.9631309977009856!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30315b7f1e2d5e3f%3A0x9e9d5c5a1e5e5e5e!2sJl.%20Tarutung%20No.49%2C%20Pematangsiantar%2C%20Sumatera%20Utara!5e0!3m2!1sid!2sid!4v1234567890"
               allowFullScreen=""
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title="Lokasi TeknikInformatikaID - Jalan Tarutung No. 49, Pematangsiantar"
+              title="Lokasi TeknikInformatikaID"
             ></iframe>
           </div>
         </div>
@@ -101,7 +98,7 @@ const Footer = () => {
 
       <div className="footer-bottom">
         <p>&copy; 2025 TeknikInformatikaID. All Rights Reserved.</p>
-        <p>Dibuat dengan <span style={{color: '#ef4444'}}>❤️</span> menggunakan <a href="https://vitejs.dev/" target="_blank" rel="noopener noreferrer">Vite</a> + <a href="https://react.dev/" target="_blank" rel="noopener noreferrer">React</a></p>
+        <p>Dibuat dengan ❤️ menggunakan <a href="https://vitejs.dev/" target="_blank" rel="noopener noreferrer">Vite</a> + <a href="https://react.dev/" target="_blank" rel="noopener noreferrer">React</a></p>
       </div>
     </footer>
   );

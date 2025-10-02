@@ -22,13 +22,11 @@ const Navbar = () => {
   return (
     <nav className="navbar">
       <div className="navbar-container">
-        {/* Logo + Brand */}
         <Link to="/" className="navbar-brand-wrapper">
           <img src="/Teknik_informatika.jpg" alt="TeknikInformatikaID" className="navbar-logo-img" />
           <span className="navbar-brand-text">TeknikInformatikaID</span>
         </Link>
 
-        {/* Menu Navigation */}
         <ul className={`navbar-menu ${isMenuOpen ? 'active' : ''}`}>
           <li><Link to="/" className={isActive('/')} onClick={() => setIsMenuOpen(false)}>Home</Link></li>
           <li><Link to="/services" className={isActive('/services')} onClick={() => setIsMenuOpen(false)}>Services</Link></li>
@@ -39,7 +37,6 @@ const Navbar = () => {
           <li><Link to="/about" className={isActive('/about')} onClick={() => setIsMenuOpen(false)}>About</Link></li>
         </ul>
 
-        {/* Right Side: Search + CTA */}
         <div className="navbar-right">
           <button className="navbar-search-btn" onClick={toggleSearch} aria-label="Search">
             <Search size={20} />
@@ -53,7 +50,6 @@ const Navbar = () => {
         </div>
       </div>
 
-      {/* Search Popup */}
       {isSearchOpen && (
         <div className="search-popup">
           <div className="search-popup-content">

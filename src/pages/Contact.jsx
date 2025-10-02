@@ -46,7 +46,7 @@ const Contact = () => {
           </div>
           <h3>Email</h3>
           <p>Kirim email untuk pertanyaan detail atau kerjasama</p>
-          <a href="mailto:jasampembuatanwebsite@gmail.com">
+          <a href="mailto:info@teknikinformatikaid.com">
             Kirim Email →
           </a>
         </div>
@@ -56,7 +56,7 @@ const Contact = () => {
             <MapPin size={32} color="white" />
           </div>
           <h3>Lokasi</h3>
-          <p>PematangSiantar, Sumatera Utara, Indonesia</p>
+          <p>Jalan Tarutung No. 49, Pematangsiantar, Sumatera Utara</p>
           <a 
             href="https://maps.app.goo.gl/XLJgdYXngJJpF8Kc7"
             target="_blank"
@@ -74,11 +74,11 @@ const Contact = () => {
 
       <div className="map-container">
         <iframe 
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3986.2686845962373!2d99.05891731475394!3d2.9642668977163947!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30315b85e7bb13e9%3A0x7b5e4c8d8e6f4c5a!2sJl.%20Tarutung%2C%20Pematangsiantar%2C%20Sumatera%20Utara!5e0!3m2!1sid!2sid!4v1234567890"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3986.3928794651467!2d99.06040731475404!3d2.9631309977009856!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30315b7f1e2d5e3f%3A0x9e9d5c5a1e5e5e5e!2sJl.%20Tarutung%20No.49%2C%20Pematangsiantar%2C%20Sumatera%20Utara!5e0!3m2!1sid!2sid!4v1234567890"
           allowFullScreen=""
           loading="lazy"
           referrerPolicy="no-referrer-when-downgrade"
-          title="Lokasi TeknikInformatikaID di Medan"
+          title="Lokasi TeknikInformatikaID di Pematangsiantar"
         ></iframe>
       </div>
 
